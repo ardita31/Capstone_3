@@ -25,7 +25,7 @@ A Power BI report analyzing four years of sales for EmporiUm, a "virtual student
 - **Sales trend:** 
 - **Top category:** 
 - **Top state:** 
-- **Best-selling book:** [
+- **Best-selling book:** 
 
 ## Data Preparation
 
