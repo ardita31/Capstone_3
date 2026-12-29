@@ -46,7 +46,7 @@ The data came from an Excel workbook of sales data and a text file of book title
 2. Open the `.pbix` file in Power BI Desktop.
 3. Use the filters and click on the visuals to explore the results.
 
-The report is also published to the class workspace in Power BI service.
+
 
 ## Tools Used
 
