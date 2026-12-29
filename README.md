@@ -37,7 +37,7 @@ The data came from an Excel workbook of sales data and a text file of book title
 
 ## Repository Contents
 
-- `[Mrapshtija]_capstone3.pbix`: Power BI report
+- `Mrapshtija_capstone3.pbix`: Power BI report
 
 
 ## How to View
