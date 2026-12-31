@@ -5,8 +5,7 @@ A Power BI report analyzing four years of sales for EmporiUm, a "virtual student
 **Scope:** East region (Connecticut and New York, 20 stores), in-store sales, January 2022 – December 2025.
 
 ## Video Demo
-
-(HERE)
+(https://yearuptemp-my.sharepoint.com/:v:/g/personal/amrapshtija_my_yearupunited_org/IQA890h_RLvST4IGvmAKEB8PAWZ9atsxCN2nKJpkZd8uEss?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hQ6AWW)
 
 ## Questions Answered
 
